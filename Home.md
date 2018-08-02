@@ -16,7 +16,7 @@
 
 
 
-# Steps to write python script to upload results:
+# Steps to write script to upload results:
 * Your script to upload results to Google sheets should do following tasks:
   1. Import libraries, Structuring the script and processing input
   2. Initialise various parameters
