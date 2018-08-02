@@ -1,0 +1,8 @@
+* [About](https://github.com/AmitSupugade/ovsqe_results/wiki#about)
+* [Before you begin](https://github.com/AmitSupugade/ovsqe_results/wiki#before-you-begin)
+* [Steps](https://github.com/AmitSupugade/ovsqe_results/wiki#steps-to-write-python-script-that-will-upload-results)
+  * [Importing Libraries](https://github.com/AmitSupugade/ovsqe_results/wiki#1-importing-libraries-and-structuring-script)
+  * [Initialize parameters](https://github.com/AmitSupugade/ovsqe_results/wiki#2-initialise-various-parameters)
+  * [Create Result sheet](https://github.com/AmitSupugade/ovsqe_results/wiki#3-create-result-sheet)
+  * [Find cells](https://github.com/AmitSupugade/ovsqe_results/wiki#4-find-sheet-and-cells)
+  * [Upload Results](https://github.com/AmitSupugade/ovsqe_results/wiki#5-upload-results)
