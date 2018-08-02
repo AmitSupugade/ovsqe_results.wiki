@@ -92,7 +92,7 @@ self.gsheet = GoogleSheet(self.template, self.titles, self.result, self.folder)
 testcell = self.get_test_cell(self.driver, self.topo)
 ```
 
-* To create a result sheet you need to call 'get_resultsheet' function of GoogleSheet object. The function takes two parameters 'testcell' and 'Name of result sheet'. 
+* To create a result sheet you need to call 'get_resultsheet' function of GoogleSheet object. The function takes two parameters 'testcell' and 'Name of result sheet'. This will return ID of your result sheet.
 ```
 self.resultsheetId = self.gsheet.get_resultsheet(testcell, self.result)
 ```
