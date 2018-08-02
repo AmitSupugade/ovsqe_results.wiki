@@ -3,7 +3,7 @@
 
 * You will need to write script similar to [OffloadResults.py](https://github.com/AmitSupugade/ovsqe_results/blob/master/OffloadResult.py). Feel free to refer to this script while writing your own script.
 
-* I have tried to explain everything in detail. If you already know the information, kindly ignore it. If you have any questions or need any help, feel free to reach out to me.
+* I have tried to explain everything in detail. If you have any questions or need any help, feel free to reach out to me.
 
 
 
